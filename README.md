@@ -101,8 +101,6 @@ npx jest
 ```
 - Coverage:
   - Redux slices reducers for expenses and settings
-- Notes:
-  - Component tests can be added with `@testing-library/react-native` when desired
 
 ## State & Navigation Overview
 
